@@ -8,42 +8,42 @@ import Quickshell
 
 ShellRoot {
   WLogout {
-    LogoutButton {
+    ActionButton {
       command: "loginctl lock-session"
       keybind: Qt.Key_K
       text: "Lock"
       icon: "lock"
     }
 
-    LogoutButton {
+    ActionButton {
       command: "uwsm stop"
       keybind: Qt.Key_E
       text: "Logout"
       icon: "logout"
     }
 
-    LogoutButton {
+    ActionButton {
       command: "systemctl suspend"
       keybind: Qt.Key_U
       text: "Suspend"
       icon: "suspend"
     }
 
-    LogoutButton {
+    ActionButton {
       command: "systemctl hibernate"
       keybind: Qt.Key_H
       text: "Hibernate"
       icon: "hibernate"
     }
 
-    LogoutButton {
+    ActionButton {
       command: "systemctl poweroff"
       keybind: Qt.Key_S
       text: "Shutdown"
       icon: "shutdown"
     }
 
-    LogoutButton {
+    ActionButton {
       command: "systemctl reboot"
       keybind: Qt.Key_R
       text: "Reboot"

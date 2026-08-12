@@ -12,7 +12,7 @@ import Quickshell.Wayland
 
 Variants {
   id: root
-  default property list<LogoutButton> buttons
+  default property list<ActionButton> buttons
 
   model: Quickshell.screens
 
@@ -111,7 +111,7 @@ Variants {
             model: buttons
 
             delegate: Rectangle {
-              required property LogoutButton modelData;
+              required property ActionButton modelData;
 
               Layout.preferredWidth: bar.btnSize
               Layout.preferredHeight: bar.btnSize

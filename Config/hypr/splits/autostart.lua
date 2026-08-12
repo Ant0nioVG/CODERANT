@@ -8,8 +8,8 @@ hl.on("hyprland.start", function()
 	-- Session daemons
 	hl.exec_cmd("uwsm app -- hypridle")
 	hl.exec_cmd("uwsm app -- swaync")
-	hl.exec_cmd("uwsm app -- quickshell")
-	-- OSD volume / brightness overlay
+	-- Shell / OSD volume / brightness overlay
+	hl.exec_cmd("qs -p ~/.config/quickshell/shell/shell.qml")
 	hl.exec_cmd("qs -p ~/.config/quickshell/osd/osd.qml")
 	-- Wallpaper daemon
 	hl.exec_cmd("uwsm app -- awww-daemon")

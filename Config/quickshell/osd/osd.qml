@@ -14,8 +14,8 @@ Scope {
   id: root
 
   // ── Configuration ───────────────────────────────────────
-  readonly property string iconDir: StandardPaths.writableLocation(StandardPaths.HomeLocation)
-    + "/.config/quickshell/icons/"
+  readonly property string iconDir: "file://" + Quickshell.env("HOME")
+    + "/.config/quickshell/osd/icons/"
 
   // ── Monitors ────────────────────────────────────────────
   VolumeMonitor {

@@ -1,5 +1,5 @@
 // ============================================================
-// Logout button model — stores command, label, icon, keybind
+// Action button model — stores command, label, icon, keybind
 // ============================================================
 
 import QtQuick
