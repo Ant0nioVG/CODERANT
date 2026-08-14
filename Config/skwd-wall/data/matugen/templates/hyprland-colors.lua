@@ -6,10 +6,15 @@
 -- ============================================================
 
 return {
-    primary             = "rgba({{colors.primary.default.hex_stripped}}ff)",
-    on_primary          = "rgba({{colors.on_primary.default.hex_stripped}}ff)",
-    primary_container   = "rgba({{colors.primary_container.default.hex_stripped}}ff)",
-    secondary           = "rgba({{colors.secondary.default.hex_stripped}}ff)",
-    surface             = "rgba({{colors.surface.default.hex_stripped}}ff)",
-    outline             = "rgba({{colors.outline.default.hex_stripped}}ff)",
+    primary             = "{{colors.primary.default.rgba}}",
+    on_primary          = "{{colors.on_primary.default.rgba}}",
+    primary_container   = "{{colors.primary_container.default.rgba}}",
+    secondary           = "{{colors.secondary.default.rgba}}",
+    on_secondary        = "{{colors.on_secondary.default.rgba}}",
+    tertiary            = "{{colors.tertiary.default.rgba}}",
+    on_tertiary         = "{{colors.on_tertiary.default.rgba}}",
+    surface             = "{{colors.surface.default.rgba}}",
+    outline             = "{{colors.outline.default.rgba}}",
+    error               = "{{colors.error.default.rgba}}",
+    on_error            = "{{colors.on_error.default.rgba}}",
 }

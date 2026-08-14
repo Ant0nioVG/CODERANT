@@ -46,7 +46,7 @@
     {
       "name": "hyprland",
       "template": "hyprland-colors.lua",
-      "output": "~/.config/hypr/splits/colors.lua"
+      "output": "~/.config/hypr/themes/colors.lua"
     },
     {
       "name": "swaync",
@@ -89,7 +89,7 @@
     {
       "name": "hyprlock",
       "template": "hyprlock-colors.conf",
-      "output": "~/.config/hypr/splits/colors-hyprlock.conf"
+      "output": "~/.config/hypr/themes/colors-hyprlock.conf"
     }
   ],
   "components": {

@@ -3,7 +3,7 @@
 -- Colors are loaded from the dynamic matugen palette.
 -- ============================================================
 
-local colors = require("splits.colors")
+local colors = require("themes.colors")
 
 hl.config({
 	general = {
