@@ -8,6 +8,23 @@ local terminal = "kitty"
 local fileManager = "thunar"
 local menu = "wofi --show drun"
 
+local function toggle_quickshell()
+	local handle = io.popen("quickshell list -p ~/.config/quickshell/shell/shell.qml -j")
+	local out = handle:read("*a")
+	handle:close()
+	local pids = {}
+	for pid in out:gmatch('"pid": (%d+)') do
+		pids[#pids + 1] = pid
+	end
+	if #pids > 0 then
+		for _, pid in ipairs(pids) do
+			os.execute("quickshell kill --pid " .. pid)
+		end
+	else
+		hl.exec_cmd("qs -p ~/.config/quickshell/shell/shell.qml")
+	end
+end
+
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.window.close())
 hl.bind(
@@ -43,6 +60,8 @@ hl.bind(
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("kitty --class floating-tool -e nvim ~/Tasks/"))
 
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.exec_cmd("kitty --class floating-tool -e nvim ~/.config/hypr/KEYBINDS.md"))
+
+hl.bind(mainMod .. " + B", toggle_quickshell)
 
 hl.bind(mainMod .. " + MOD5 + E", hl.dsp.exec_cmd("kitty --class floating-tool -e yazi"))
 
