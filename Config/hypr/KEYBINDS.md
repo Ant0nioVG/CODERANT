@@ -42,8 +42,8 @@
 | `SUPER + SHIFT + T` | Open task manager (nvim)      |
 | `SUPER + SHIFT + K` | Show keybinds (nvim)          |
 | `SUPER + B`         | Toggle quickshell panel       |
-| `SUPER + MOD5 + E`     | Open file manager (yazi)          |
-| `SUPER + MOD5 + RETURN` | Open floating kitty              |
+| `SUPER + MOD5 + E`      | Open file manager (yazi)    |
+| `SUPER + MOD5 + RETURN` | Open floating kitty         |
 
 ## Media Keys
 

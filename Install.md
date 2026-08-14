@@ -58,7 +58,8 @@ for d in ~/CODERANT/Config/*; do
 done
 
 cp ~/CODERANT/Home/.zshrc ~/.zshrc
-mkdir -p ~/Wallpapers
+mkdir -p ~/Wallpapers/Images/
+mkdir -p ~/Wallpapers/Videos/
 
 # Install plugins on first launch
 nvim

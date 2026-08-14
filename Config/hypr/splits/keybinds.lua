@@ -1,5 +1,6 @@
 -- ============================================================
--- Keybinds - main keybindings for Hyprland
+-- KEYBINDINGS
+-- Main keybindings for Hyprland.
 -- Mod key: SUPER (Windows key)
 -- ============================================================
 
@@ -27,10 +28,7 @@ end
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.window.close())
-hl.bind(
-	mainMod .. " + M",
-	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch exit")
-)
+hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("qs -p ~/.config/quickshell/wlogout/shell.qml"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))

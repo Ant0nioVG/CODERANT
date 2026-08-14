@@ -9,8 +9,8 @@
     "wallpaperPerMonitor": false
   },
   "paths": {
-    "wallpaper": "~/Wallpapers",
-    "videoWallpaper": "~/videowalls",
+    "wallpaper": "~/Wallpapers/Images/",
+    "videoWallpaper": "~/Wallpapers/Videos/",
     "cache": "",
     "templates": "",
     "scripts": "",
