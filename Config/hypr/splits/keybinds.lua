@@ -58,7 +58,7 @@ hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("kitty --class floating-tool 
 hl.bind(
 	mainMod .. " + SHIFT + K",
 	hl.dsp.exec_cmd(
-		"cat ~/.config/hypr/KEYBINDS.md | rofi -dmenu -i -p '' -theme-str 'window { width: 562px; } configuration { font: \"monospace 12\"; }'"
+		"cat ~/.config/hypr/KEYBINDS.rofi | rofi -dmenu -i -p '' -theme-str 'window { width: 562px; } configuration { font: \"monospace 12\"; }'"
 	)
 )
 
