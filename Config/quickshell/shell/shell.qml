@@ -38,7 +38,7 @@ PanelWindow {
   Rectangle {
     anchors.fill: parent
     radius: 3
-    color: "#B3000000"
+    color: "#CC000000" // CC000000
 
     ColumnLayout {
       anchors.fill: parent
