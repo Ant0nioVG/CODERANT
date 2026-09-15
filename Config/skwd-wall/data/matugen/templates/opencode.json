@@ -2,18 +2,12 @@
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
     "primary": "{{colors.primary.default.hex}}",
-    "on_primary": "{{colors.on_primary.default.hex}}",
     "secondary": "{{colors.secondary.default.hex}}",
-    "on_secondary": "{{colors.on_secondary.default.hex}}",
-    "surface": "{{colors.surface.default.hex}}",
     "on_surface": "{{colors.on_surface.default.hex}}",
     "surface_variant": "#111111",
     "on_surface_variant": "{{colors.on_surface_variant.default.hex}}",
     "bg_black": "#000000b3",
-    "background": "{{colors.surface.default.hex}}",
-    "on_background": "{{colors.on_surface.default.hex}}",
     "error": "{{colors.error.default.hex}}",
-    "on_error": "{{colors.on_error.default.hex}}",
     "outline": "{{colors.outline.default.hex}}",
     "outline_variant": "{{colors.outline_variant.default.hex}}"
   },

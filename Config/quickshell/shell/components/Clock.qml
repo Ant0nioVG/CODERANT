@@ -8,7 +8,7 @@ Item {
   id: root
 
   // ── Configuration ───────────────────────────────────────
-  property var colors: QtObject { property color surfaceText: "#e0e3e8" }
+  property var colors: QtObject { property color on_surface: "#e0e3e8" }
   property int fontSize: 14
 
   // ── Size ────────────────────────────────────────────────
@@ -29,7 +29,8 @@ Item {
     Text {
       anchors.horizontalCenter: parent.horizontalCenter
       text: clockTime.hours
-      color: root.colors.surfaceText
+      color: root.colors.on_surface
+      font.family: "JetBrains Mono"
       font.pixelSize: root.fontSize
       font.weight: Font.Bold
     }
@@ -37,7 +38,8 @@ Item {
     Text {
       anchors.horizontalCenter: parent.horizontalCenter
       text: clockTime.minutes
-      color: root.colors.surfaceText
+      color: root.colors.on_surface
+      font.family: "JetBrains Mono"
       font.pixelSize: root.fontSize
       font.weight: Font.Bold
       opacity: 0.7

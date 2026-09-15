@@ -68,9 +68,9 @@ Scope {
 
   // ── Dynamic colors ──────────────────────────────────────
   property var colors: QtObject {
-    property color surfaceContainer: "#1c2024"
-    property color surfaceText: "#e0e3e8"
-    property color surfaceVariant: "#3f484f"
+    property color surface_container: "#1c2024"
+    property color on_surface: "#e0e3e8"
+    property color surface_variant: "#3f484f"
     property color primary: "#8aceff"
   }
 
@@ -82,9 +82,9 @@ Scope {
     onLoaded: {
       try {
         var c = JSON.parse(text().trim());
-        if (c.surfaceContainer) root.colors.surfaceContainer = c.surfaceContainer;
-        if (c.surfaceText) root.colors.surfaceText = c.surfaceText;
-        if (c.surfaceVariant) root.colors.surfaceVariant = c.surfaceVariant;
+        if (c.surface_container) root.colors.surface_container = c.surface_container;
+        if (c.on_surface) root.colors.on_surface = c.on_surface;
+        if (c.surface_variant) root.colors.surface_variant = c.surface_variant;
         if (c.primary) root.colors.primary = c.primary;
       } catch (e) {}
     }
@@ -106,7 +106,7 @@ Scope {
     Rectangle {
       anchors.fill: parent
       radius: 10
-      color: "#b3000000"
+      color: "#CC000000" // CC000000
 
       ColumnLayout {
         anchors.centerIn: parent

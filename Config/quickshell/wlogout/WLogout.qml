@@ -56,8 +56,8 @@ Variants {
       id: colors
       visible: false
       property color background: "#101417"
-      property color surfaceContainer: "#1c2024"
-      property color surfaceText: "#e0e3e8"
+      property color surface_container: "#1c2024"
+      property color on_surface: "#e0e3e8"
       property color primary: "#8aceff"
 
       // ── Live palette (colors.json, hot reload) ──────────
@@ -69,8 +69,8 @@ Variants {
           try {
             var c = JSON.parse(text().trim());
             if (c.background) colors.background = c.background;
-            if (c.surfaceContainer) colors.surfaceContainer = c.surfaceContainer;
-            if (c.surfaceText) colors.surfaceText = c.surfaceText;
+            if (c.surface_container) colors.surface_container = c.surface_container;
+            if (c.on_surface) colors.on_surface = c.on_surface;
             if (c.primary) colors.primary = c.primary;
           } catch (e) {}
         }
@@ -155,6 +155,7 @@ Variants {
                 Text {
                   Layout.alignment: Qt.AlignHCenter
                   text: modelData.text
+                  font.family: "Inter"
                   font.pointSize: 10
                   color: ma.containsMouse ? "#000000" : "#ffffff"
                 }

@@ -41,14 +41,14 @@ BarButton {
   // outline      → not ready
   // tertiary     → charging / full
   // error        → critical (< 10 %)
-  // errorContainer → low (< 25 %)
-  // surfaceText  → normal
+  // error_container → low (< 25 %)
+  // on_surface   → normal
   color: {
     if (!ready)              return colors.outline;
     if (charging || full)    return colors.tertiary;
     if (critical)            return colors.error;
-    if (level <= 0.25)       return colors.errorContainer;
-    return colors.surfaceText;
+    if (level <= 0.25)       return colors.error_container;
+    return colors.on_surface;
   }
 
   highlightOpacity: 0.7

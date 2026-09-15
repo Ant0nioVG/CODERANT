@@ -13,15 +13,15 @@ Item {
   // ── Configuration ───────────────────────────────────────
   property alias iconSource: icon.source
   property var colors: QtObject {
-    property color surfaceText: "#e0e3e8"
-    property color surfaceVariant: "#3f484f"
+    property color on_surface: "#e0e3e8"
+    property color surface_variant: "#3f484f"
     property color outline: "#89929a"
     property color error: "#ffb4ab"
-    property color errorContainer: "#93000a"
+    property color error_container: "#93000a"
     property color tertiary: "#eab2ff"
   }
-  property color color: colors.surfaceText
-  property color hoverColor: colors.surfaceVariant
+  property color color: colors.on_surface
+  property color hoverColor: colors.surface_variant
   property color bgColor: "transparent"
   property real highlightOpacity: 0.7
   property int iconSize: 18

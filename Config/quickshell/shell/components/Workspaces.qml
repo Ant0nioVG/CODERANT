@@ -13,9 +13,9 @@ Item {
   // ── Configuration ───────────────────────────────────────
   property var colors: QtObject {
     property color primary: "#8aceff"
-    property color primaryText: "#00344e"
-    property color surfaceVariant: "#3f484f"
-    property color surfaceText: "#e0e3e8"
+    property color on_primary: "#00344e"
+    property color surface_variant: "#3f484f"
+    property color on_surface: "#e0e3e8"
     property color outline: "#89929a"
   }
   property var model: WorkspaceModel {}
@@ -93,7 +93,7 @@ Item {
         readonly property var ws: root.model.getWorkspace(wsNumber)
         readonly property bool isActive: wsNumber === root.model.focusedWorkspace
         readonly property bool isOccupied: root.model.isOccupied(wsNumber)
-        readonly property color cv: root.colors.surfaceVariant
+        readonly property color cv: root.colors.surface_variant
 
         Rectangle {
           anchors.fill: parent
@@ -109,10 +109,11 @@ Item {
           anchors.centerIn: parent
           text: delegate.wsNumber
           color: isActive
-            ? root.colors.primaryText
+            ? root.colors.on_primary
             : (isOccupied
-              ? root.colors.surfaceText
+              ? root.colors.on_surface
               : root.colors.outline)
+          font.family: "Inter"
           font.pixelSize: 10
           font.weight: isActive ? Font.Black : (isOccupied ? Font.Bold : Font.Medium)
           z: 2

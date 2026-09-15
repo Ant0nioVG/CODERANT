@@ -15,7 +15,7 @@ BarButton {
   iconSource: iconDir + "power-fill.svg"
   iconSize: 18
   color: colors.error
-  hoverColor: colors.errorContainer
+  hoverColor: colors.error_container
   highlightOpacity: 1.0
 
   // ── Process ─────────────────────────────────────────────

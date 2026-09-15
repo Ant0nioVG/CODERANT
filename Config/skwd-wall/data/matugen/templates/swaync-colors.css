@@ -3,4 +3,4 @@
  * Imported by style.css via: @import "colors.css";
  * ============================================================ */
 
-@define-color notification_title_color {{colors.primary.default.hex}};
+@define-color primary {{colors.primary.default.hex}};

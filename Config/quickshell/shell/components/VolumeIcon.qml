@@ -40,12 +40,12 @@ BarButton {
   // outline   → disconnected / near-zero
   // error     → muted
   // tertiary  → overdriven (> 1.0)
-  // surfaceText → normal
+  // on_surface → normal
   color: {
     if (!hasSink)      return colors.outline;
     if (isMuted)       return colors.error;
     if (volume > 1.0)  return colors.tertiary;
-    if (volume > 0.33) return colors.surfaceText;
+    if (volume > 0.33) return colors.on_surface;
     return colors.outline;
   }
 

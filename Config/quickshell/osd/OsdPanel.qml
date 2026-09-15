@@ -13,9 +13,9 @@ Item {
   property url iconSource: ""
   property real progress: 0.0
   property var colors: QtObject {
-    property color surfaceContainer: "#1c2024"
-    property color surfaceText: "#e0e3e8"
-    property color surfaceVariant: "#3f484f"
+    property color surface_container: "#1c2024"
+    property color on_surface: "#e0e3e8"
+    property color surface_variant: "#3f484f"
     property color primary: "#8aceff"
   }
 
@@ -49,7 +49,7 @@ Item {
       ColorOverlay {
         anchors.fill: osdIcon
         source: osdIcon
-        color: root.colors.surfaceText
+        color: root.colors.on_surface
       }
     }
 
@@ -59,7 +59,7 @@ Item {
       Layout.preferredWidth: 120
       Layout.preferredHeight: 12
       radius: 6
-      color: Qt.rgba(root.colors.surfaceVariant.r, root.colors.surfaceVariant.g, root.colors.surfaceVariant.b, 0.5)
+      color: Qt.rgba(root.colors.surface_variant.r, root.colors.surface_variant.g, root.colors.surface_variant.b, 0.5)
 
       Rectangle {
         anchors {
