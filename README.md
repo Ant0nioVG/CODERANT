@@ -12,7 +12,7 @@ A modern, fast, and visually cohesive dotfiles collection for **CachyOS** powere
 
 ## Features
 
-- **Dynamic Material You Theming** — Colors extracted from your wallpaper via `matugen` propagate to every component: Hyprland, Kitty, Swaync, Wofi, Yazi, Neovim, Quickshell, Vesktop (Discord), and OpenCode.
+- **Dynamic Material You Theming** — Colors extracted from your wallpaper via `matugen` propagate to every component: Hyprland, Kitty, Swaync, Rofi, Yazi, Neovim, Quickshell, Vesktop (Discord), and OpenCode.
 - **Quickshell Panel** — A polished, reactive taskbar and OSD built with QML, featuring workspaces, volume, brightness, network, battery, notifications, clock, and power menu.
 - **LazyVim Neovim** — Fully featured Neovim setup with 50+ plugins, custom dashboard, and multiple colorschemes.
 - **Wayland Native** — All applications configured to run natively on Wayland for optimal performance.
@@ -41,7 +41,7 @@ A modern, fast, and visually cohesive dotfiles collection for **CachyOS** powere
 </details>
 <details>
   <summary>Launcher</summary>
-  <img src="Images/6_Wofi.webp" alt="Launcher">
+  <img src="Images/6_Rofi.webp" alt="Launcher">
 </details>
 <details>
   <summary>Power Menu</summary>
@@ -65,7 +65,7 @@ A modern, fast, and visually cohesive dotfiles collection for **CachyOS** powere
 | **[Kitty](https://sw.kovidgoyal.net/kitty/)**                      | GPU-accelerated terminal with dynamic wallpaper-based theme         |
 | **[Neovim](https://neovim.io)**                                    | Editor with LazyVim framework                       |
 | **[Swaync](https://github.com/ErikReider/SwayNotificationCenter)** | Notification center with MD3 styling                                |
-| **[Wofi](https://hg.sr.ht/~scoopta/wofi)**                         | Application launcher with custom theming                            |
+| **[Rofi](https://github.com/davatorium/rofi)**                   | Application launcher with custom theming                            |
 | **[Yazi](https://yazi-rs.github.io)**                              | Terminal file manager with Nerd Font icons                          |
 | **[Hyprlock](https://github.com/hyprwm/hyprlock)**                 | Lockscreen with blurred wallpaper, clock, and status indicators     |
 | **[Hypridle](https://github.com/hyprwm/hypridle)**                 | Idle management daemon (dim → lock → suspend)                       |
@@ -100,7 +100,7 @@ All keybindings are documented in [Config/hypr/KEYBINDS.md](Config/hypr/KEYBINDS
 │   ├── nvim/           # Neovim (LazyVim overrides)
 │   ├── quickshell/     # Panel bar, OSD, wlogout (QML)
 │   ├── swaync/         # Notification center
-│   ├── wofi/           # Application launcher
+│   ├── rofi/           # Application launcher
 │   ├── yazi/           # File manager
 │   ├── skwd-wall/      # Wallpaper + Matugen theming
 │   ├── btop/           # System monitor
