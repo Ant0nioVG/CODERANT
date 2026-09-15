@@ -1,0 +1,58 @@
+@import "colors.rasi"
+
+configuration {
+    modes: "drun";
+    font: "Jetbrains Mono 12";
+    show-icons: false;
+    display-drun: "";
+}
+
+* {
+    normal-background: transparent;
+    alternate-normal-background: transparent;
+    selected-normal-background: transparent;
+}
+
+textbox-prompt-colon {
+    expand: false;
+    str: "";
+    margin: 0px 0px 0px 0px;
+}
+
+window {
+    width: 417px;
+    height: 758px;
+    border: none;
+    border-radius: 3px;
+    padding: 30px;
+
+    location: west;
+    x-offset: 6px;
+
+    background-color: rgba(0, 0, 0, 0.8); // 0.8
+}
+
+inputbar {
+    background-color: transparent;
+    padding: 0 0 27px 0;
+    text-color: @foreground;
+}
+
+entry {
+    placeholder: "Search";
+    placeholder-color: @foreground;
+}
+
+listview {
+    spacing: 10px;
+    border: none;
+    scrollbar: none;
+}
+
+element-text {
+    text-color: @foreground;
+}
+
+element-text selected {
+    text-color: @selected;
+}

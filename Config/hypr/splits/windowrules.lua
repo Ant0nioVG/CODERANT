@@ -13,6 +13,15 @@ hl.window_rule({
 	center = true,
 })
 
+hl.window_rule({
+	match = {
+		class = "floating-keybinds",
+	},
+	float = true,
+	size = "419 monitor_h - 10",
+	move = "55 5",
+})
+
 -- Suppress maximize events globally to prevent issues
 local suppressMaximizeRule = hl.window_rule({
 	name = "suppress-maximize-events",
@@ -58,7 +67,7 @@ hl.layer_rule({
 })
 
 hl.layer_rule({
-	match = { namespace = "wofi" },
+	match = { namespace = "rofi" },
 	name = "wofi",
 	blur = true,
 	ignore_alpha = 0,

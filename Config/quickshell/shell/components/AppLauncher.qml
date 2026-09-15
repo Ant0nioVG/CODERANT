@@ -18,7 +18,7 @@ BarButton {
   // ── Process ─────────────────────────────────────────────
   Process {
     id: launcher
-    command: ["wofi", "--show", "drun"]
+    command: ["rofi", "-show", "drun"]
   }
 
   onClicked: launcher.startDetached()

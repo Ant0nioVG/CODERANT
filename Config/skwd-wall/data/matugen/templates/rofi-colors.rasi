@@ -1,0 +1,10 @@
+// ============================================================
+// Matugen template: Rofi colors
+// Generates the Matugen colors used by the Rofi config as
+// theme variables.
+// ============================================================
+
+* {
+    foreground:     {{colors.on_surface.default.hex_alpha}};
+    selected:       {{colors.primary.default.hex_alpha}};
+}

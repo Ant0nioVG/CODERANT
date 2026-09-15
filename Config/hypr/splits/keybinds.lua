@@ -7,7 +7,7 @@
 local mainMod = "SUPER"
 local terminal = "kitty"
 local fileManager = "thunar"
-local menu = "wofi --show drun"
+local menu = "rofi -show drun"
 
 local function toggle_quickshell()
 	local handle = io.popen("quickshell list -p ~/.config/quickshell/shell/shell.qml -j")
@@ -50,14 +50,17 @@ hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("skwd wall toggle"))
 
 hl.bind(
 	mainMod .. " + V",
-	hl.dsp.exec_cmd(
-		"cliphist list | wofi --dmenu --pre-display-cmd \"echo '%s' | cut -f2-\" | cliphist decode | wl-copy"
-	)
+	hl.dsp.exec_cmd("cliphist list | rofi -dmenu -p '' -display-columns 2 | cliphist decode | wl-copy")
 )
 
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("kitty --class floating-tool -e nvim ~/Tasks/"))
 
-hl.bind(mainMod .. " + SHIFT + K", hl.dsp.exec_cmd("kitty --class floating-tool -e nvim ~/.config/hypr/KEYBINDS.md"))
+hl.bind(
+	mainMod .. " + SHIFT + K",
+	hl.dsp.exec_cmd(
+		"cat ~/.config/hypr/KEYBINDS.md | rofi -dmenu -i -p '' -theme-str 'window { width: 562px; } configuration { font: \"monospace 12\"; }'"
+	)
+)
 
 hl.bind(mainMod .. " + B", toggle_quickshell)
 

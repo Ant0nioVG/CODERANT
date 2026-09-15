@@ -1,5 +1,5 @@
 {
-  "compositor": "hyprland",
+  "compositor": "hypr",
   "monitor": "",
   "general": {
     "locale": "",
@@ -90,6 +90,11 @@
       "name": "hyprlock",
       "template": "hyprlock-colors.conf",
       "output": "~/.config/hypr/themes/colors-hyprlock.conf"
+    },
+    {
+      "name": "rofi",
+      "template": "rofi-colors.rasi",
+      "output": "~/.config/rofi/colors.rasi"
     }
   ],
   "components": {
@@ -97,7 +102,8 @@
       "displayMode": "wall",
       "sliceSpacing": -30,
       "hexScrollStep": 1,
-      "customPresets": {}
+      "customPresets": {},
+      "gridRows": 3
     }
   },
   "wallpaperMute": true,
