@@ -7,7 +7,7 @@ sudo pacman -S hyprland hypridle hyprlock hyprshot swaync kitty thunar quickshel
   qt6-base qt6-declarative qt6-wayland qt6-svg wireplumber upower brightnessctl playerctl \
   cliphist polkit-gnome wofi nemo pulsemixer btop imagemagick noto-fonts ttf-jetbrains-mono-nerd \
   ttf-cascadia-code-nerd kvantum zsh zsh-syntax-highlighting zsh-autosuggestions yazi base-devel git \
-  neovim wl-clipboard wget lsd fastfetch bat zoxide
+  neovim wl-clipboard wget lsd fastfetch bat zoxide rofi
 ```
 
 ## AUR Packages
